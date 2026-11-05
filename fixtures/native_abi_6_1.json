@@ -1,0 +1,134 @@
+{
+  "source": "Metadata and Marshal.OffsetOf, installed VOCALOID6Plugin.dll",
+  "assembly_version": "6.1.0.1",
+  "structs": [
+    {
+      "name": "VSMSequenceData",
+      "size": 24,
+      "fields": [
+        {
+          "name": "<SamplingRate>k__BackingField",
+          "offset": 0
+        },
+        {
+          "name": "<MaxNumTracks>k__BackingField",
+          "offset": 8
+        },
+        {
+          "name": "<MaxUndoCount>k__BackingField",
+          "offset": 16
+        }
+      ]
+    },
+    {
+      "name": "VSMNoteEvent",
+      "size": 12,
+      "fields": [
+        {
+          "name": "<Duration>k__BackingField",
+          "offset": 0
+        },
+        {
+          "name": "<Number>k__BackingField",
+          "offset": 4
+        },
+        {
+          "name": "<Velocity>k__BackingField",
+          "offset": 8
+        }
+      ]
+    },
+    {
+      "name": "VSMNoteExpression",
+      "size": 24,
+      "fields": [
+        {
+          "name": "<Accent>k__BackingField",
+          "offset": 0
+        },
+        {
+          "name": "<Decay>k__BackingField",
+          "offset": 4
+        },
+        {
+          "name": "<BendDepth>k__BackingField",
+          "offset": 8
+        },
+        {
+          "name": "<BendLength>k__BackingField",
+          "offset": 12
+        },
+        {
+          "name": "<Opening>k__BackingField",
+          "offset": 16
+        },
+        {
+          "name": "RisePort",
+          "offset": 20
+        },
+        {
+          "name": "FallPort",
+          "offset": 21
+        }
+      ]
+    },
+    {
+      "name": "VSMAiNoteExpression",
+      "size": 52,
+      "fields": [
+        {
+          "name": "<PitchFine>k__BackingField",
+          "offset": 0
+        },
+        {
+          "name": "<PitchDriftStart>k__BackingField",
+          "offset": 4
+        },
+        {
+          "name": "<PitchDriftEnd>k__BackingField",
+          "offset": 8
+        },
+        {
+          "name": "<PitchScalingCenter>k__BackingField",
+          "offset": 12
+        },
+        {
+          "name": "<PitchScalingOrigin>k__BackingField",
+          "offset": 16
+        },
+        {
+          "name": "<PitchTransitionStart>k__BackingField",
+          "offset": 20
+        },
+        {
+          "name": "<PitchTransitionEnd>k__BackingField",
+          "offset": 24
+        },
+        {
+          "name": "<AmplitudeWhole>k__BackingField",
+          "offset": 28
+        },
+        {
+          "name": "<AmplitudeStart>k__BackingField",
+          "offset": 32
+        },
+        {
+          "name": "<AmplitudeEnd>k__BackingField",
+          "offset": 36
+        },
+        {
+          "name": "<FormantWhole>k__BackingField",
+          "offset": 40
+        },
+        {
+          "name": "<FormantStart>k__BackingField",
+          "offset": 44
+        },
+        {
+          "name": "<FormantEnd>k__BackingField",
+          "offset": 48
+        }
+      ]
+    }
+  ]
+}

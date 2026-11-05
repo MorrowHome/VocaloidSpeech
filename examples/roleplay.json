@@ -1,0 +1,11 @@
+{
+  "text": "别着急，我会一直陪着你。今天发生了什么？你可以慢慢告诉我。",
+  "voice": "v4-meng",
+  "style": "soft",
+  "options": {
+    "rate": 0.95,
+    "breath": 35,
+    "vibrato": 6,
+    "seed": 20261025
+  }
+}

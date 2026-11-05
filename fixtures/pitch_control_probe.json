@@ -1,0 +1,14 @@
+{
+  "description": "Native PIT calibration: sustained ah, MIDI 60, PBS12, 0 then +4096 (six semitones).",
+  "duration": 1800,
+  "speech_mode": true,
+  "notes": [{"position": 40, "duration": 1550, "number": 60, "lyric": "啊", "phonemes": "a"}],
+  "controls": [
+    {"position": 0, "controller": "PBS", "value": 12},
+    {"position": 0, "controller": "DYN", "value": 64},
+    {"position": 0, "controller": "PIT", "value": 0},
+    {"position": 700, "controller": "PIT", "value": 0},
+    {"position": 820, "controller": "PIT", "value": 4096},
+    {"position": 1600, "controller": "PIT", "value": 4096}
+  ]
+}

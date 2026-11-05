@@ -1,0 +1,9 @@
+{
+  "description": "Two explicit ah vowels at MIDI 60 and 64. No text processing or prosody.",
+  "duration": 1920,
+  "tempo": 12000,
+  "notes": [
+    {"position": 0, "duration": 600, "number": 60, "lyric": "啊", "phonemes": "a"},
+    {"position": 720, "duration": 600, "number": 64, "lyric": "啊", "phonemes": "a"}
+  ]
+}

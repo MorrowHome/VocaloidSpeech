@@ -1,0 +1,29 @@
+{
+  "text": "妈妈说，今天的天气真好。",
+  "voice": "v4-meng",
+  "style": "soft",
+  "options": {
+    "pitch": 65,
+    "tone2_pitch": 64,
+    "tone3_pitch": 62,
+    "tone4_pitch": 63,
+    "tone5_pitch": 62,
+    "rate": 0.88,
+    "tone_strength": 1.05,
+    "pause_scale": 1.0,
+    "breath": 42,
+    "vibrato": 6,
+    "energy": 0.85,
+    "seed": 20261025,
+    "flat_notes": true,
+    "pbs": 12,
+    "bpm": 120.0,
+    "resolution": 480,
+    "numerator": 4,
+    "denominator": 4,
+    "input_mode": "chinese",
+    "normalization": "enhanced",
+    "articulation": "connected",
+    "pitch_shift": 0
+  }
+}

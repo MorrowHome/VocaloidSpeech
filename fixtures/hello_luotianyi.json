@@ -1,0 +1,14 @@
+{
+  "description": "Fixed phrase: 你好，我是洛天依。 Manually supplied notes and phonemes; no automatic tuning.",
+  "duration": 2400,
+  "tempo": 12000,
+  "notes": [
+    {"position": 0, "duration": 240, "number": 64, "lyric": "你", "phonemes": "n i"},
+    {"position": 260, "duration": 300, "number": 62, "lyric": "好", "phonemes": "x AU"},
+    {"position": 720, "duration": 240, "number": 64, "lyric": "我", "phonemes": "uo"},
+    {"position": 980, "duration": 200, "number": 63, "lyric": "是", "phonemes": "s` i`"},
+    {"position": 1200, "duration": 240, "number": 64, "lyric": "洛", "phonemes": "l uo"},
+    {"position": 1460, "duration": 240, "number": 65, "lyric": "天", "phonemes": "t_h iE_n"},
+    {"position": 1720, "duration": 360, "number": 64, "lyric": "依", "phonemes": "i"}
+  ]
+}

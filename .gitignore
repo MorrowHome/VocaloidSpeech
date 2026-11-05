@@ -1,0 +1,61 @@
+# Local tools, environments and research-only upstream copies
+/.tools/
+/.research/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Builds, native runtime resources and generated audio
+/build/
+/dist/
+/outputs/
+/runtime/
+/导出音频/
+*.wav
+*.pcm
+*.mp3
+*.flac
+*.ogg
+*.partial.*
+*.zip
+*.7z
+*.tar.gz
+
+# Commercial voicebanks, engine binaries and native build intermediates
+*.ddb
+*.ddi
+*.vvd
+*.dll
+*.exe
+*.msi
+*.pdb
+*.obj
+*.lib
+*.exp
+
+# App-local preferences, jobs and private registry/installation data
+/data/jobs/
+/data/settings.json
+/data/app-error.log
+**/registry/
+**/private-registry/
+**/bank.json
+*.hiv
+*.hive
+*.reg
+
+# Local credentials and editor/OS state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
