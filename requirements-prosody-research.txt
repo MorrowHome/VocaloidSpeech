@@ -1,0 +1,12 @@
+# Research only. Install torch's CPU wheel using the official CPU extra index:
+# --extra-index-url https://download.pytorch.org/whl/cpu
+-r requirements-fastspeech2.txt
+praat-parselmouth==0.4.7
+torch==2.9.1+cpu
+transformers==4.57.3
+safetensors==0.7.0
+scipy==1.16.3
+numba==0.63.1
+yacs==0.1.8
+sherpa-onnx==2.0.1
+setuptools==80.9.0

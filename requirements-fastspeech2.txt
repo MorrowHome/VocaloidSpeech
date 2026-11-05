@@ -1,0 +1,6 @@
+# Optional experiment dependencies; the desktop application's requirements stay separate.
+numpy==2.3.5
+onnx==1.19.1
+onnxruntime==1.23.2
+pypinyin==0.55.0
+jieba==0.42.1
